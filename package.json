@@ -1,0 +1,65 @@
+{
+    "name": "crittervatar",
+    "version": "0.1.0",
+    "description": "Cute procedural critter SVG avatars from a numeric id, plus short tokens for user-built critters and a headless React builder hook.",
+    "license": "MIT",
+    "type": "module",
+    "sideEffects": false,
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        },
+        "./builder": {
+            "types": "./dist/builder/index.d.ts",
+            "import": "./dist/builder/index.js",
+            "default": "./dist/builder/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "keywords": [
+        "avatar",
+        "svg",
+        "identicon",
+        "critter",
+        "profile-picture",
+        "react"
+    ],
+    "scripts": {
+        "build": "tsup",
+        "test": "vitest run",
+        "prepublishOnly": "npm run build && npm test"
+    },
+    "peerDependencies": {
+        "react": ">=18"
+    },
+    "peerDependenciesMeta": {
+        "react": {
+            "optional": true
+        }
+    },
+    "devDependencies": {
+        "@testing-library/react": "^16.3.3",
+        "@types/node": "^22.20.8",
+        "@types/react": "^19.3.3",
+        "jsdom": "^31.1.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "tsup": "^9.0.0",
+        "typescript": "^6.0.3",
+        "vitest": "^5.1.2"
+    },
+    "typesVersions": {
+        "*": {
+            "builder": [
+                "./dist/builder/index.d.ts"
+            ]
+        }
+    }
+}
