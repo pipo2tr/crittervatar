@@ -3,6 +3,14 @@
     "version": "0.1.0",
     "description": "Cute procedural critter SVG avatars from a numeric id, plus short tokens for user-built critters and a headless React builder hook.",
     "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/pipo2tr/crittervatar.git"
+    },
+    "homepage": "https://github.com/pipo2tr/crittervatar#readme",
+    "bugs": {
+        "url": "https://github.com/pipo2tr/crittervatar/issues"
+    },
     "type": "module",
     "sideEffects": false,
     "exports": {
